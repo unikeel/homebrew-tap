@@ -2,23 +2,23 @@
 class Keyvoke < Formula
   desc "Command-line client of Keyvoke, for a person or a CI job"
   homepage "https://github.com/unikeel/homebrew-tap"
-  version "0.7.0"
+  version "0.8.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/unikeel/homebrew-tap/releases/download/keyvoke-cli/v0.7.0/keyvoke-0.7.0-darwin-arm64.tar.gz"
-      sha256 "101681974ceedfa465bf74a376838ff41688b58c01a0dd9cd65c0610b1419f4a"
+      url "https://github.com/unikeel/homebrew-tap/releases/download/keyvoke-cli/v0.8.0/keyvoke-0.8.0-darwin-arm64.tar.gz"
+      sha256 "c6ef138efd4026e7134e55cf7ef1d7992f2947715b37ad9a93bad280c44fae9a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/unikeel/homebrew-tap/releases/download/keyvoke-cli/v0.7.0/keyvoke-0.7.0-linux-arm64.tar.gz"
-      sha256 "8a72a1db0116a0a7eed4af5561ca8194e1fcf11acb43d1d18983e3e369dfe76e"
+      url "https://github.com/unikeel/homebrew-tap/releases/download/keyvoke-cli/v0.8.0/keyvoke-0.8.0-linux-arm64.tar.gz"
+      sha256 "44417109aa6bcaa302d53574f073b4fcad6f7e32d3cf7a6528594ab29701f2df"
     end
     on_intel do
-      url "https://github.com/unikeel/homebrew-tap/releases/download/keyvoke-cli/v0.7.0/keyvoke-0.7.0-linux-amd64.tar.gz"
-      sha256 "2c836686fba34c06813094b762eb119f9e980a0e9b6d34544ebc250446c65a38"
+      url "https://github.com/unikeel/homebrew-tap/releases/download/keyvoke-cli/v0.8.0/keyvoke-0.8.0-linux-amd64.tar.gz"
+      sha256 "77c87f90292381c158942350026c4a5da461692e4846a874b6c49c66e28e6cc2"
     end
   end
 
